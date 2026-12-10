@@ -284,13 +284,3 @@ a { color: inherit; }
   position: fixed; left: 50%; bottom: 24px; transform: translateX(-50%); z-index: 40;
   background: var(--ink); color: var(--bg); padding: 12px 20px; font-weight: 700;
 }
-
-/* ===== Responsive ===== */
-@media (max-width: 1024px) {
-  .skills-grid, .projects-grid { grid-template-columns: repeat(2, 1fr); }
-  .hero { grid-template-columns: 3fr 2fr; }
-}
-@media (prefers-reduced-motion: reduce) {
-  html { scroll-behavior: auto; }
-  *, *::before, *::after { transition: none !important; animation-duration: 1ms !important; }
-}
