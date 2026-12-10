@@ -318,3 +318,8 @@ a { color: inherit; }
   position: fixed; left: 50%; bottom: 24px; transform: translateX(-50%); z-index: 40;
   background: var(--ink); color: var(--bg); padding: 12px 20px; font-weight: 700;
 }
+  /* Hide skill progress bars */
+.skills-grid .bar,
+.skills-grid .bar-fill {
+  display: none !important;
+}
