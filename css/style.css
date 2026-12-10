@@ -173,38 +173,20 @@ a { color: inherit; }
 .about-lists h3 { margin-bottom: 10px; }
 .dash-list li { padding: 6px 0; border-bottom: 1px solid var(--line); }
 
-/* Skills */
-.skills-grid {
-  display: grid;
-  grid-template-columns: repeat(3, 1fr);
-  gap: 24px;
-}
-
-.skill-card {
-  border: 2px solid var(--ink);
-  background: var(--surface);
-  padding: 24px;
-}
-
-.skill-card h3 {
-  font: 700 22px/1.2 var(--display);
-  margin-bottom: 20px;
-}
-
-.skill-list {
-  display: grid;
-  gap: 18px;
-}
-
-.skill-top {
-  display: flex;
-  justify-content: space-between;
-  margin-bottom: 8px;
-  font-weight: 700;
-}
-
 .bar {
-  display: none;
+  height: 10px;
+  border: none;
+  background: transparent;
+}
+
+.bar-fill {
+  height: 100%;
+  background: var(--ink);
+  transition: background 200ms var(--ease);
+}
+
+.skill-card:hover .bar-fill {
+  background: var(--accent);
 }
 
 /* Projects */
