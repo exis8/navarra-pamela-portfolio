@@ -133,10 +133,6 @@ function renderSkills(skills) {
             <li>
               <div class="skill-top">
               <span>${escapeHTML(skill.name)}</span></div>
-              <div class="bar" role="progressbar" aria-label="${escapeHTML(skill.name)} proficiency"
-                aria-valuenow="${Number(skill.level)}" aria-valuemin="0" aria-valuemax="100">
-                <div class="bar-fill" style="width:${Number(skill.level)}%"></div>
-              </div>
             </li>`
             )
             .join("")}
