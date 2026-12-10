@@ -213,11 +213,12 @@ a { color: inherit; }
 .bar-fill {
   height: 100%;
   background: var(--ink);
-  transition: background 200ms var(--ease);
+  transition: backgro.bar {
+  display: none;
 }
 
-.skill-card:hover .bar-fill {
-  background: var(--accent);
+.bar-fill {
+  display: none;
 }
 
 /* Projects */
