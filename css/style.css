@@ -307,13 +307,15 @@ a { color: inherit; }
   display: none !important;
 }
 
-/* Mobile layout */
+
+/* ===== Mobile layout ===== */
 @media (max-width: 760px) {
+
   html,
   body {
     width: 100%;
     max-width: 100%;
-    overflow-x: clip;
+    overflow-x: hidden;
   }
 
   .container {
@@ -323,25 +325,149 @@ a { color: inherit; }
     padding-right: 20px;
   }
 
+  /* Header */
   .header-inner {
     min-width: 0;
+    height: 72px;
     gap: 8px;
   }
 
-  .nav {
-    display: none;
+  .logo {
+    font-size: 30px;
+  }
+
+  .header-actions {
+    gap: 10px;
+  }
+
+  .icon-btn {
+    width: 48px;
+    height: 48px;
+    font-size: 24px;
   }
 
   .menu-btn {
     display: inline-flex;
   }
 
+  .nav {
+    display: none;
+    position: absolute;
+    top: 100%;
+    left: 0;
+    right: 0;
+    width: 100%;
+    background: var(--bg);
+    border-bottom: 1px solid var(--line);
+    padding: 12px 20px;
+  }
+
+  .nav.open {
+    display: block;
+  }
+
   .nav-list {
+    display: flex;
     flex-direction: column;
     gap: 4px;
   }
 
-  .hero,
+  .nav-list a {
+    display: flex;
+    width: 100%;
+    padding: 10px 12px;
+  }
+
+  /* Hero section */
+  .hero {
+    display: flex;
+    flex-direction: column;
+    align-items: stretch;
+    gap: 36px;
+    padding-top: 40px;
+    padding-bottom: 64px;
+  }
+
+  /* Profile card appears before introduction */
+  .hero-card {
+    order: -1;
+    display: grid;
+    grid-template-columns: 35% minmax(0, 1fr);
+    width: 100%;
+    min-width: 0;
+    overflow: hidden;
+  }
+
+  .hero-card img {
+    width: 100%;
+    height: 100%;
+    min-height: 190px;
+    aspect-ratio: auto;
+    object-fit: cover;
+    object-position: center;
+    border-bottom: 0;
+    border-right: 2px solid var(--ink);
+  }
+
+  .facts {
+    min-width: 0;
+    padding: 8px 12px;
+  }
+
+  .facts div {
+    gap: 6px;
+    padding: 12px 0;
+  }
+
+  .facts dt {
+    font-size: 11px;
+  }
+
+  .facts dd {
+    font-size: 15px;
+    overflow-wrap: anywhere;
+  }
+
+  /* Introduction */
+  .hero-text {
+    width: 100%;
+    min-width: 0;
+  }
+
+  .hero-text > .label {
+    font-size: 12px;
+    line-height: 1.7;
+  }
+
+  .hero-name {
+    font-size: clamp(38px, 10vw, 58px);
+    line-height: 1.05;
+    margin: 20px 0 28px;
+    overflow-wrap: anywhere;
+  }
+
+  .hero-tagline {
+    font-size: 19px;
+    line-height: 1.8;
+    max-width: 100%;
+  }
+
+  .hero-actions {
+    display: flex;
+    flex-wrap: nowrap;
+    gap: 12px;
+    width: 100%;
+  }
+
+  .hero-actions .btn {
+    flex: 1;
+    min-width: 0;
+    padding: 12px 10px;
+    font-size: 14px;
+    text-align: center;
+  }
+
+  /* Other sections */
   .about-grid,
   .about-lists,
   .contact-grid,
@@ -349,6 +475,7 @@ a { color: inherit; }
   .skills-grid {
     grid-template-columns: minmax(0, 1fr);
     min-width: 0;
+    gap: 20px;
   }
 
   .section-head {
@@ -366,52 +493,14 @@ a { color: inherit; }
     min-width: 0;
   }
 
+  .search,
   .search input {
     width: 100%;
-  }
-}
-
-/* Prevent horizontal overflow on mobile */
-@media (max-width: 760px) {
-  html,
-  body {
-    width: 100%;
     max-width: 100%;
-    overflow-x: hidden;
-  }
-
-  .container {
-    width: 100%;
-    max-width: 100%;
-    padding-left: 20px;
-    padding-right: 20px;
-  }
-
-  .header-inner {
-    min-width: 0;
-  }
-
-  .nav {
-    min-width: 0;
-    max-width: 100%;
-  }
-
-  .nav-list {
-    flex-wrap: wrap;
-  }
-
-  .hero,
-  .about-grid,
-  .contact-grid,
-  .projects-grid,
-  .skills-grid {
-    grid-template-columns: minmax(0, 1fr);
-    min-width: 0;
   }
 
   img,
-  input,
-  .skill-card,
-  .project-card {
+  input {
     max-width: 100%;
   }
+}
