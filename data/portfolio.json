@@ -20,7 +20,7 @@
   },
   "about": {
     "introduction": "Hi, I'm Pamela — an Information Technology student who enjoys building websites that are simple.",
-    "background": ""I love exploring the world of IT, learning new technologies, and taking on new challenges along the way. I enjoy discovering what I can create and continuously growing my skills."",
+    "background": "I love exploring the world of IT, learning new technologies, and taking on new challenges along the way. I enjoy discovering what I can create and continuously growing my skills.",
     "goals": [
   "Complete my IT degree and continue improving my skills",
   "Explore more opportunities in the world of technology",
@@ -41,19 +41,19 @@
       "items": [
         {
           "name": "HTML5",
-          "level": 90
+          "level": 50
         },
         {
           "name": "CSS3",
-          "level": 85
+          "level": 50
         },
         {
           "name": "JavaScript",
-          "level": 75
+          "level": 50
         },
         {
           "name": "Tailwind CSS",
-          "level": 70
+          "level": 50
         }
       ]
     },
@@ -62,15 +62,15 @@
       "items": [
         {
           "name": "TypeScript",
-          "level": 60
+          "level": 50
         },
         {
           "name": "PostgreSQL",
-          "level": 55
+          "level": 50
         },
         {
           "name": "JSON",
-          "level": 80
+          "level": 50
         }
       ]
     },
@@ -79,19 +79,19 @@
       "items": [
         {
           "name": "Git & GitHub",
-          "level": 75
+          "level": 50
         },
         {
           "name": "GitHub Pages",
-          "level": 80
+          "level": 50
         },
         {
           "name": "Vercel",
-          "level": 65
+          "level": 50
         },
         {
           "name": "VS Code",
-          "level": 85
+          "level": 50
         }
       ]
     }
