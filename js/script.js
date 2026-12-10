@@ -2,7 +2,6 @@
  * JSON-driven portfolio.
  * Flow: fetch data/portfolio.json -> check response -> response.json() -> render sections into the DOM.
  * Every repeated element is generated from an array, so adding items to the JSON
- * needs no changes to index.html or to this file.
  */
 
 const DATA_URL = "data/portfolio.json";
@@ -12,7 +11,7 @@ const state = { projects: [], filter: "All", query: "" };
 
 const $ = (selector) => document.querySelector(selector);
 
-/** Escape text before inserting it into HTML. */
+
 function escapeHTML(value) {
   return String(value ?? "")
     .replaceAll("&", "&amp;")
