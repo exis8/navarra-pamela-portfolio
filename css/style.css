@@ -335,3 +335,48 @@ a { color: inherit; }
     width: 100%;
   }
 }
+
+/* Prevent horizontal overflow on mobile */
+@media (max-width: 760px) {
+  html,
+  body {
+    width: 100%;
+    max-width: 100%;
+    overflow-x: hidden;
+  }
+
+  .container {
+    width: 100%;
+    max-width: 100%;
+    padding-left: 20px;
+    padding-right: 20px;
+  }
+
+  .header-inner {
+    min-width: 0;
+  }
+
+  .nav {
+    min-width: 0;
+    max-width: 100%;
+  }
+
+  .nav-list {
+    flex-wrap: wrap;
+  }
+
+  .hero,
+  .about-grid,
+  .contact-grid,
+  .projects-grid,
+  .skills-grid {
+    grid-template-columns: minmax(0, 1fr);
+    min-width: 0;
+  }
+
+  img,
+  input,
+  .skill-card,
+  .project-card {
+    max-width: 100%;
+  }
