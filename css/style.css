@@ -138,7 +138,7 @@ a { color: inherit; }
   padding-top: 72px; padding-bottom: 96px;
 }
 .hero-name {
-  font: 750 clamp(36px, 5.5vw, 80px)/1.05 var(--display);
+  font: 775 clamp(36px, 5.5vw, 80px)/1.05 var(--display);
   letter-spacing: -0.05em;
   margin: 20px 0 28px;
   overflow-wrap: normal;
