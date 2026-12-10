@@ -3,7 +3,7 @@
     "fullName": "Pamela Lyka C. Navarra",
     "initials": "PN",
     "title": "IT Student & Aspiring Web Developer",
-    "tagline": "I turn class ideas into clean, responsive websites with HTML, CSS, JavaScript, PHP and Java.",
+    "tagline": "I am an aspiring IT professional who enjoys building creative, responsive, and user-friendly websites and applications.",
     "location": "Philippines",
     "email": "pamela.navarra12@gmail.com",
     "profileImage": "images/profile.jpg",
@@ -19,13 +19,21 @@
     }
   },
   "about": {
-    "introduction": "Hi, I'm Pamela — an Information Technology student who enjoys building websites that are simple to use and pleasant to look at.",
-    "background": "My interest in IT started when I made my first HTML page in class. Since then I have practiced front-end development with HTML, CSS and JavaScript, and learned server-side and object-oriented programming through PHP and Java coursework.",
+    "introduction": "Hi, I'm Pamela — an Information Technology student who enjoys building websites that are simple.",
+    "background": ""I love exploring the world of IT, learning new technologies, and taking on new challenges along the way. I enjoy discovering what I can create and continuously growing my skills."",
     "goals": [
-      "Finish my IT degree with strong web development skills",
-      "Land a web development internship",
-      "Build and publish more real projects on GitHub"
+  "Complete my IT degree and continue improving my skills",
+  "Explore more opportunities in the world of technology",
+  "Gain experience by working on different IT projects"
     ]
+    "interests": [
+  "Exploring new things",
+  "Learning new skills",
+  "Discovering new ideas",
+  "Trying new experiences",
+  "Taking on new challenges",
+  "Continuous self-improvement"
+]
   },
   "skills": [
     {
