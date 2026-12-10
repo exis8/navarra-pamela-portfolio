@@ -1,0 +1,185 @@
+{
+  "personalInfo": {
+    "fullName": "Pamela Lyka C. Navarra",
+    "initials": "PN",
+    "title": "IT Student & Aspiring Web Developer",
+    "tagline": "I turn class ideas into clean, responsive websites with HTML, CSS, JavaScript, PHP and Java.",
+    "location": "Philippines",
+    "email": "pamela.navarra12@gmail.com",
+    "profileImage": "images/profile.jpg",
+    "profileAlt": "Portrait photo of Pamela Lyka C. Navarra",
+    "status": "Open to internships",
+    "cta": {
+      "label": "View my projects",
+      "link": "#projects"
+    },
+    "secondaryCta": {
+      "label": "Contact me",
+      "link": "#contact"
+    }
+  },
+  "about": {
+    "introduction": "Hi, I'm Pamela — an Information Technology student who enjoys building websites that are simple to use and pleasant to look at.",
+    "background": "My interest in IT started when I made my first HTML page in class. Since then I have practiced front-end development with HTML, CSS and JavaScript, and learned server-side and object-oriented programming through PHP and Java coursework.",
+    "goals": [
+      "Finish my IT degree with strong web development skills",
+      "Land a web development internship",
+      "Build and publish more real projects on GitHub"
+    ]
+  },
+  "skills": [
+    {
+      "category": "Front-End",
+      "items": [
+        {
+          "name": "HTML5",
+          "level": 90
+        },
+        {
+          "name": "CSS3",
+          "level": 85
+        },
+        {
+          "name": "JavaScript",
+          "level": 75
+        },
+        {
+          "name": "Tailwind CSS",
+          "level": 70
+        }
+      ]
+    },
+    {
+      "category": "Frameworks & Data",
+      "items": [
+        {
+          "name": "TypeScript",
+          "level": 60
+        },
+        {
+          "name": "PostgreSQL",
+          "level": 55
+        },
+        {
+          "name": "JSON",
+          "level": 80
+        }
+      ]
+    },
+    {
+      "category": "Tools & Deployment",
+      "items": [
+        {
+          "name": "Git & GitHub",
+          "level": 75
+        },
+        {
+          "name": "GitHub Pages",
+          "level": 80
+        },
+        {
+          "name": "Vercel",
+          "level": 65
+        },
+        {
+          "name": "VS Code",
+          "level": 85
+        }
+      ]
+    }
+  ],
+  "projects": [
+    {
+      "title": "JL & D Tracker – Inventory System",
+      "description": "A web-based inventory management system for JL & D Enterprises Motor Parts, where products can be added by name and brand and their stock tracked.",
+      "image": "images/project1.jpg",
+      "imageAlt": "Screenshot of the JL & D Tracker inventory management page with the Add New Product form",
+      "technologies": [
+        "HTML",
+        "CSS",
+        "JavaScript",
+        "Tailwind CSS",
+        "Alpine.js"
+      ],
+      "link": "https://exis8.github.io/Inventory_System_project/"
+    },
+    {
+      "title": "CCIS Panelist Assign – Thesis Project",
+      "description": "My thesis system: students submit their thesis title and adviser, and it ranks CCIS panelists by how closely their expertise matches the topic, then assigns a chair and two members.",
+      "image": "images/project2.jpg",
+      "imageAlt": "Screenshot of the CCIS Panelist Assign home page showing expertise match scores and an assigned thesis panel",
+      "technologies": [
+        "Vue",
+        "TypeScript",
+        "PostgreSQL",
+        "CSS"
+      ],
+      "link": "https://automation-panelist.vercel.app"
+    },
+    {
+      "title": "Team Profile Website",
+      "description": "A group project website that introduces our team members with their profiles, roles and photos.",
+      "image": "images/project3.jpg",
+      "imageAlt": "Screenshot of the Team Profile website home page",
+      "technologies": [
+        "HTML",
+        "CSS",
+        "JavaScript"
+      ],
+      "link": "https://exis8.github.io/Team_Profile/"
+    }
+  ],
+  "education": [
+    {
+      "institution": "Caraga State University",
+      "program": "Bachelor of Science in Information Technology",
+      "years": "2022 – Present",
+      "description": "College studies in IT, including web development (IT 110), programming with Java and PHP, and databases."
+    },
+    {
+      "institution": "Timber City Academy",
+      "program": "High School",
+      "years": "2020 – 2022",
+      "description": "Completed the final years of high school."
+    },
+    {
+      "institution": "Ampayon National High School",
+      "program": "High School",
+      "years": "2018 – 2020",
+      "description": "Continued high school studies."
+    },
+    {
+      "institution": "Agusan National High School",
+      "program": "High School",
+      "years": "2015 – 2017",
+      "description": "Started high school studies."
+    },
+    {
+      "institution": "Ampayon Central Elementary School",
+      "program": "Elementary",
+      "years": "2009 – 2015",
+      "description": "Completed elementary education."
+    }
+  ],
+  "socialLinks": [
+    {
+      "platform": "GitHub",
+      "username": "github.com/exis8",
+      "url": "https://github.com/exis8"
+    },
+    {
+      "platform": "Facebook",
+      "username": "facebook.com/exissspam",
+      "url": "https://www.facebook.com/exissspam"
+    },
+    {
+      "platform": "Instagram",
+      "username": "instagram.com/exissspam",
+      "url": "https://www.instagram.com/exissspam/"
+    }
+  ],
+  "footer": {
+    "siteName": "Pamela Lyka C. Navarra — Portfolio",
+    "note": "Built with HTML5, CSS3, vanilla JavaScript and JSON for IT 110."
+  }
+}
