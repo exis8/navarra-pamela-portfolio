@@ -289,6 +289,14 @@ a { color: inherit; }
   opacity: 0; pointer-events: none; transform: translateY(12px);
   transition: opacity 200ms var(--ease), transform 200ms var(--ease);
 }
+/* Tablet */
+@media (max-width: 1024px) and (min-width: 761px) {
+  .skills-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}
+
+/* Phone */
 @media (max-width: 760px) {
   .skills-grid {
     grid-template-columns: 1fr;
@@ -296,16 +304,10 @@ a { color: inherit; }
   }
 
   .skill-card {
-    display: block;
     width: 100%;
     border: 2px solid var(--ink);
     background: var(--surface);
     padding: 24px;
-  }
-
-  .skill-card h3 {
-    font-size: 22px;
-    margin-bottom: 20px;
   }
 }
 .back-to-top.visible { opacity: 1; pointer-events: auto; transform: none; }
