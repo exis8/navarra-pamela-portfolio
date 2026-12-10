@@ -179,7 +179,7 @@ a { color: inherit; }
 .skill-card h3 { font: 700 22px/1.2 var(--display); margin-bottom: 20px; }
 .skill-list { display: grid; gap: 18px; }
 .skill-top { display: flex; justify-content: space-between; margin-bottom: 8px; font-weight: 700; }
-.bar { height: 10px; border: 2px solid var(--ink); background: var(--bg); }
+.bar {height: 10px; border: none;background: transparent;}
 .bar-fill { height: 100%; background: var(--ink); transition: background 200ms var(--ease); }
 .skill-card:hover .bar-fill { background: var(--accent); }
 
