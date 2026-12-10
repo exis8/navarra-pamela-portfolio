@@ -1,0 +1,91 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Portfolio</title>
+    <meta name="description" content="JSON-driven personal portfolio website built with HTML5, CSS3 and vanilla JavaScript." />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@500&family=Manrope:wght@400;500;700&family=Syne:wght@700;800&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="css/style.css" />
+  </head>
+  <body>
+    <a class="skip-link" href="#main">Skip to content</a>
+
+    <header class="site-header">
+      <div class="container header-inner">
+        <a href="#home" class="logo" id="logo">Portfolio</a>
+        <nav class="nav" id="nav" aria-label="Main navigation">
+          <ul class="nav-list">
+            <li><a href="#about">About</a></li>
+            <li><a href="#skills">Skills</a></li>
+            <li><a href="#projects">Projects</a></li>
+            <li><a href="#education">Education</a></li>
+            <li><a href="#contact">Contact</a></li>
+          </ul>
+        </nav>
+        <div class="header-actions">
+          <button class="icon-btn" id="theme-toggle" type="button" aria-label="Switch to dark mode">
+            <span aria-hidden="true">◐</span>
+          </button>
+          <button class="icon-btn menu-btn" id="menu-btn" type="button" aria-label="Open menu" aria-expanded="false" aria-controls="nav">
+            <span class="bars" aria-hidden="true"><span></span><span></span></span>
+          </button>
+        </div>
+      </div>
+    </header>
+
+    <main id="main">
+      <section class="status container" id="status" role="status" aria-live="polite">
+        <span class="spinner" aria-hidden="true"></span>
+        <p>Loading portfolio…</p>
+      </section>
+
+      <section id="home" class="hero container" aria-label="Introduction" hidden></section>
+
+      <section id="about" class="section container" aria-labelledby="about-title" hidden>
+        <header class="section-head"><span class="label">01</span><h2 id="about-title">About Me</h2></header>
+        <div class="about-grid" id="about-content"></div>
+      </section>
+
+      <section id="skills" class="section container" aria-labelledby="skills-title" hidden>
+        <header class="section-head"><span class="label">02</span><h2 id="skills-title">Skills</h2></header>
+        <div class="skills-grid" id="skills-content"></div>
+      </section>
+
+      <section id="projects" class="section container" aria-labelledby="projects-title" hidden>
+        <header class="section-head"><span class="label">03</span><h2 id="projects-title">Projects</h2></header>
+        <div class="project-tools">
+          <label class="search">
+            <span class="visually-hidden">Search projects</span>
+            <input type="search" id="project-search" placeholder="Search projects…" />
+          </label>
+        </div>
+        <p class="result-count label" id="project-count" aria-live="polite"></p>
+        <div class="projects-grid" id="projects-content"></div>
+      </section>
+
+      <section id="education" class="section container" aria-labelledby="education-title" hidden>
+        <header class="section-head"><span class="label">04</span><h2 id="education-title">Education</h2></header>
+        <div class="timeline" id="education-content"></div>
+      </section>
+
+      <section id="contact" class="section container" aria-labelledby="contact-title" hidden>
+        <header class="section-head"><span class="label">05</span><h2 id="contact-title">Contact</h2></header>
+        <div class="contact-grid" id="contact-content"></div>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <div class="container footer-inner" id="footer-content"></div>
+    </footer>
+
+    <button class="back-to-top" id="back-to-top" type="button" aria-label="Back to top">↑</button>
+
+    <script src="js/script.js" defer></script>
+  </body>
+</html>
