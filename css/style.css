@@ -258,6 +258,25 @@ a { color: inherit; }
   opacity: 0; pointer-events: none; transform: translateY(12px);
   transition: opacity 200ms var(--ease), transform 200ms var(--ease);
 }
+@media (max-width: 760px) {
+  .skills-grid {
+    grid-template-columns: 1fr;
+    gap: 20px;
+  }
+
+  .skill-card {
+    display: block;
+    width: 100%;
+    border: 2px solid var(--ink);
+    background: var(--surface);
+    padding: 24px;
+  }
+
+  .skill-card h3 {
+    font-size: 22px;
+    margin-bottom: 20px;
+  }
+}
 .back-to-top.visible { opacity: 1; pointer-events: auto; transform: none; }
 
 /* Toast */
