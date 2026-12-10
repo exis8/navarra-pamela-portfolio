@@ -290,27 +290,6 @@ a { color: inherit; }
   .skills-grid, .projects-grid { grid-template-columns: repeat(2, 1fr); }
   .hero { grid-template-columns: 3fr 2fr; }
 }
-
-@media (max-width: 760px) {
-  .container { padding: 0 20px; }
-  .menu-btn { display: inline-flex; }
-  .nav {
-    display: none; position: absolute; top: 68px; left: 0; right: 0;
-    background: var(--bg); border-bottom: 2px solid var(--ink); padding: 8px 20px 16px;
-  }
-  .nav.open { display: block; }
-  .nav-list { flex-direction: column; }
-  .hero { grid-template-columns: 1fr; padding-top: 32px; padding-bottom: 72px; gap: 32px; }
-  .hero-card { order: -1; display: grid; grid-template-columns: 120px 1fr; }
-  .hero-card img { height: 100%; border-bottom: 0; border-right: 2px solid var(--ink); }
-  .facts { padding: 0 14px; }
-  .facts div { padding: 6px 0; }
-  .section { padding-bottom: 72px; }
-  .about-grid, .about-lists, .skills-grid, .projects-grid, .contact-grid { grid-template-columns: 1fr; }
-  .edu-item { grid-template-columns: 1fr; gap: 6px; }
-  .search, .search input { width: 100%; }
-}
-
 @media (prefers-reduced-motion: reduce) {
   html { scroll-behavior: auto; }
   *, *::before, *::after { transition: none !important; animation-duration: 1ms !important; }
