@@ -135,7 +135,7 @@
         "JavaScript"
       ],
       "link": "https://exis8.github.io/Team_Profile/"
-    }
+    },
       {
       "title": "Student Information System",
       "description": "A website that store student informations.",
@@ -147,7 +147,7 @@
         "JavaScript",
       ],
       "link": "https://exis8.github.io/studentinfo/"
-    },
+    }
   ],
   "education": [
     {
