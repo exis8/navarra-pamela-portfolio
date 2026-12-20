@@ -66,5 +66,3 @@ Save and refresh — the new item appears automatically.
 ## Running locally
 `fetch()` does not work from `file://`. Use VS Code "Live Server" or run `python -m http.server` in this folder and open http://localhost:8000.
 
-## Screenshots
-Add `screenshots/desktop.png` and `screenshots/mobile.png` captured from the live GitHub Pages site.
