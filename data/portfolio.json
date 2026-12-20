@@ -135,6 +135,18 @@
         "JavaScript"
       ],
       "link": "https://exis8.github.io/Team_Profile/"
+    },
+    {
+      "title": "Student Information System",
+      "description": "Student stpre information sytem.",
+      "image": "images/project4.jpg",
+      "imageAlt": "Screenshot of the Student Information Systempage",
+      "technologies": [
+        "HTML",
+        "CSS",
+        "JavaScript"
+      ],
+      "link": "https://exis8.github.io/studentinfo/"
     }
   ],
   "education": [
