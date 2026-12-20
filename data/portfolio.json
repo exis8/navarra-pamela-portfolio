@@ -135,18 +135,6 @@
         "JavaScript"
       ],
       "link": "https://exis8.github.io/Team_Profile/"
-    },
-      {
-      "title": "Student Information System",
-      "description": "A website that store student informations.",
-      "image": "images/project4.jpg",
-      "imageAlt": "Screenshot of the page with the Add New Product form",
-      "technologies": [
-        "HTML",
-        "CSS",
-        "JavaScript"
-      ],
-      "link": "https://exis8.github.io/studentinfo/"
     }
   ],
   "education": [
